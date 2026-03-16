@@ -1,1 +1,0 @@
-console.log("Site Bello Açaí carregado");
